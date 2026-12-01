@@ -25,8 +25,8 @@
     "node"
   ],
   "dependencies": {
-    "node-gyp": "^10.2.0",
-    "node-waf": "^10.1.0"
+    "node-gyp": "^13.1.0",
+    "node-waf": "^10.1.1"
   },
   "scripts": {
     "install": "node-waf configure build",
